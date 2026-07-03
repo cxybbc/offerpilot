@@ -1,0 +1,25 @@
+{
+  "name": "offer-pilot-workbench",
+  "version": "1.0.0",
+  "description": "AI 求职工作台 MVP，包含 React 前端、Express 后端与 DeepSeek 兼容 AI 能力。",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix frontend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "express",
+    "deepseek",
+    "ai",
+    "job-hunting"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

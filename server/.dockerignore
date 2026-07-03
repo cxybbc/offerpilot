@@ -1,0 +1,6 @@
+node_modules
+.env
+data/history.db
+data/history.db-shm
+data/history.db-wal
+npm-debug.log*

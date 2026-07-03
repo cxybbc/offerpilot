@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.gitignore
+.env
+server/.env
+server/data/history.db
+server/data/history.db-shm
+server/data/history.db-wal
+frontend/.vite
+npm-debug.log*

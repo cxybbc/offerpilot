@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.env
+server/.env
+server/data/history.json
+server/data/history.db
+server/data/history.db-shm
+server/data/history.db-wal
+frontend/.vite/
